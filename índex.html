@@ -1,0 +1,22 @@
+{
+  "name": "dimas-corp-consulta",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "next": "13.4.10",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+SHEET_CSV_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vTpldePDq-iPLMPS3hOh26w_2Kf4PM_ZcblCWVrJehYYSAi2RfdYdIi0CteLtFlC-pJW3diGuVqzhUH/pubhtml"
+API_KEY="sua_api_key_para_painel_interno_se_quiser"
+NEXT_PUBLIC_APP_NAME="Dimas Corp"
+import '../styles/globals.css'
+
+export default function MyApp({ Component, pageProps }) {
+  return <Component {...pageProps} />
+}
